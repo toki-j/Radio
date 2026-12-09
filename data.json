@@ -1,0 +1,915 @@
+{
+  "records": [
+    {
+      "prefecture": "山形",
+      "area": "村山",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "山形 540"
+    },
+    {
+      "prefecture": "山形",
+      "area": "村山",
+      "type": "AM",
+      "station": "YBC山形放送",
+      "frequency": "AM山形 918"
+    },
+    {
+      "prefecture": "山形",
+      "area": "村山",
+      "type": "AM",
+      "station": "YBC山形放送",
+      "frequency": "ワイドFM山形 92.4"
+    },
+    {
+      "prefecture": "山形",
+      "area": "村山",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "山形 82.1"
+    },
+    {
+      "prefecture": "山形",
+      "area": "村山",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "朝日 83.7"
+    },
+    {
+      "prefecture": "山形",
+      "area": "村山",
+      "type": "FM",
+      "station": "Rhythm Station\nエフエム山形",
+      "frequency": "山形 80.4"
+    },
+    {
+      "prefecture": "山形",
+      "area": "村山",
+      "type": "コミュニティFM",
+      "station": "ラジオモンスター\n山形コミュニティ放送",
+      "frequency": "山形 76.2"
+    },
+    {
+      "prefecture": "山形",
+      "area": "最上",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "新庄 1341"
+    },
+    {
+      "prefecture": "山形",
+      "area": "最上",
+      "type": "AM",
+      "station": "YBC山形放送",
+      "frequency": "新庄AM 918"
+    },
+    {
+      "prefecture": "山形",
+      "area": "最上",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "新庄 88.3"
+    },
+    {
+      "prefecture": "山形",
+      "area": "最上",
+      "type": "FM",
+      "station": "Rhythm Station\nエフエム山形",
+      "frequency": "新庄 78.2"
+    },
+    {
+      "prefecture": "山形",
+      "area": "最上",
+      "type": "コミュニティFM",
+      "station": "あすラジ\n新庄コミュニティ放送",
+      "frequency": "新庄 89.6"
+    },
+    {
+      "prefecture": "山形",
+      "area": "置賜",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "米沢 1026"
+    },
+    {
+      "prefecture": "山形",
+      "area": "置賜",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "小国 1584"
+    },
+    {
+      "prefecture": "山形",
+      "area": "置賜",
+      "type": "AM",
+      "station": "YBC山形放送",
+      "frequency": "AM米沢・小国 918"
+    },
+    {
+      "prefecture": "山形",
+      "area": "置賜",
+      "type": "AM",
+      "station": "YBC山形放送",
+      "frequency": "ワイドFM置賜 92.4"
+    },
+    {
+      "prefecture": "山形",
+      "area": "置賜",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "白鷹 84.0"
+    },
+    {
+      "prefecture": "山形",
+      "area": "置賜",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "米沢 84.2"
+    },
+    {
+      "prefecture": "山形",
+      "area": "置賜",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "長井 84.6"
+    },
+    {
+      "prefecture": "山形",
+      "area": "置賜",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "小国 89.8"
+    },
+    {
+      "prefecture": "山形",
+      "area": "置賜",
+      "type": "FM",
+      "station": "Rhythm Station\nエフエム山形",
+      "frequency": "米沢 77.3"
+    },
+    {
+      "prefecture": "山形",
+      "area": "置賜",
+      "type": "コミュニティFM",
+      "station": "よねざわNCVエフエム",
+      "frequency": "米沢 83.4"
+    },
+    {
+      "prefecture": "山形",
+      "area": "置賜",
+      "type": "コミュニティFM",
+      "station": "おらんだラジオ\nエフエムい～じゃん",
+      "frequency": "長井 77.7"
+    },
+    {
+      "prefecture": "山形",
+      "area": "庄内",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "鶴岡 1368"
+    },
+    {
+      "prefecture": "山形",
+      "area": "庄内",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "温海 1584"
+    },
+    {
+      "prefecture": "山形",
+      "area": "庄内",
+      "type": "AM",
+      "station": "YBC山形放送",
+      "frequency": "AM鶴岡・酒田 918"
+    },
+    {
+      "prefecture": "山形",
+      "area": "庄内",
+      "type": "AM",
+      "station": "YBC山形放送",
+      "frequency": "ワイドFM庄内 92.4"
+    },
+    {
+      "prefecture": "山形",
+      "area": "庄内",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "温海 84.8"
+    },
+    {
+      "prefecture": "山形",
+      "area": "庄内",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "鶴岡 86.0"
+    },
+    {
+      "prefecture": "山形",
+      "area": "庄内",
+      "type": "FM",
+      "station": "Rhythm Station\nエフエム山形",
+      "frequency": "鶴岡 76.9"
+    },
+    {
+      "prefecture": "山形",
+      "area": "庄内",
+      "type": "コミュニティFM",
+      "station": "ハーバーRADIO\n酒田エフエム",
+      "frequency": "酒田 76.1"
+    },
+    {
+      "prefecture": "福島",
+      "area": "浜通り",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "原町 1026"
+    },
+    {
+      "prefecture": "福島",
+      "area": "浜通り",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "双葉 1161"
+    },
+    {
+      "prefecture": "福島",
+      "area": "浜通り",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "いわき 1341"
+    },
+    {
+      "prefecture": "福島",
+      "area": "浜通り",
+      "type": "AM",
+      "station": "rfcラジオ福島",
+      "frequency": "AMいわき 1341"
+    },
+    {
+      "prefecture": "福島",
+      "area": "浜通り",
+      "type": "AM",
+      "station": "rfcラジオ福島",
+      "frequency": "ワイドFMいわき・原町 90.2"
+    },
+    {
+      "prefecture": "福島",
+      "area": "浜通り",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "原町 83.3"
+    },
+    {
+      "prefecture": "福島",
+      "area": "浜通り",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "勿来 83.6"
+    },
+    {
+      "prefecture": "福島",
+      "area": "浜通り",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "塙 83.8"
+    },
+    {
+      "prefecture": "福島",
+      "area": "浜通り",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "富岡 83.8"
+    },
+    {
+      "prefecture": "福島",
+      "area": "浜通り",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "いわき 86.1"
+    },
+    {
+      "prefecture": "福島",
+      "area": "浜通り",
+      "type": "FM",
+      "station": "ふくしまFM",
+      "frequency": "いわき・原町 78.6"
+    },
+    {
+      "prefecture": "福島",
+      "area": "浜通り",
+      "type": "コミュニティFM",
+      "station": "SEA WAVE\nFMいわき",
+      "frequency": "いわき 76.2"
+    },
+    {
+      "prefecture": "福島",
+      "area": "中通り",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "郡山 846"
+    },
+    {
+      "prefecture": "福島",
+      "area": "中通り",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "福島 1323"
+    },
+    {
+      "prefecture": "福島",
+      "area": "中通り",
+      "type": "AM",
+      "station": "rfcラジオ福島",
+      "frequency": "AM郡山 1098"
+    },
+    {
+      "prefecture": "福島",
+      "area": "中通り",
+      "type": "AM",
+      "station": "rfcラジオ福島",
+      "frequency": "AM福島 1458"
+    },
+    {
+      "prefecture": "福島",
+      "area": "中通り",
+      "type": "AM",
+      "station": "rfcラジオ福島",
+      "frequency": "ワイドFM福島・郡山 90.8"
+    },
+    {
+      "prefecture": "福島",
+      "area": "中通り",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "福島 85.3\n小野 84.0\n白河 84.3\n月館 84.6"
+    },
+    {
+      "prefecture": "福島",
+      "area": "中通り",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "小野 84.0"
+    },
+    {
+      "prefecture": "福島",
+      "area": "中通り",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "白河 84.3"
+    },
+    {
+      "prefecture": "福島",
+      "area": "中通り",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "月館 84.6"
+    },
+    {
+      "prefecture": "福島",
+      "area": "中通り",
+      "type": "FM",
+      "station": "ふくしまFM",
+      "frequency": "郡山 81.8"
+    },
+    {
+      "prefecture": "福島",
+      "area": "中通り",
+      "type": "FM",
+      "station": "ふくしまFM",
+      "frequency": "白河 79.8"
+    },
+    {
+      "prefecture": "福島",
+      "area": "中通り",
+      "type": "コミュニティFM",
+      "station": "FMポコ\n福島コミュニティ放送",
+      "frequency": "福島 76.2"
+    },
+    {
+      "prefecture": "福島",
+      "area": "中通り",
+      "type": "コミュニティFM",
+      "station": "FM Mot.Com",
+      "frequency": "本宮 77.7"
+    },
+    {
+      "prefecture": "福島",
+      "area": "中通り",
+      "type": "コミュニティFM",
+      "station": "KOCOラジ\n郡山コミュニティ放送",
+      "frequency": "郡山 79.1"
+    },
+    {
+      "prefecture": "福島",
+      "area": "中通り",
+      "type": "コミュニティFM",
+      "station": "ULTRA FM",
+      "frequency": "須賀川 86.8"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "会津若松 1161"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "田島 1341"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "西会津 1368"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "只見 1584"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "AM",
+      "station": "rfcラジオ福島",
+      "frequency": "AM会津若松 1395"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "AM",
+      "station": "rfcラジオ福島",
+      "frequency": "FM東金山 77.8"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "AM",
+      "station": "rfcラジオ福島",
+      "frequency": "FM西金山・金山 79.3"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "AM",
+      "station": "rfcラジオ福島",
+      "frequency": "ワイドFM会津若松 90.8"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "西金山 83.3"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "東只見 83.7"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "東金山 84.1"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "南郷 84.5"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "只見 84.8"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "柳津三島 84.9"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "田島 85.0"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "会津若松 85.9"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "FM",
+      "station": "ふくしまFM",
+      "frequency": "会津若松 82.8"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "コミュニティFM",
+      "station": "FM愛's\nエフエム会津",
+      "frequency": "会津若松 76.2"
+    },
+    {
+      "prefecture": "福島",
+      "area": "会津",
+      "type": "コミュニティFM",
+      "station": "FMきたかた",
+      "frequency": "喜多方 78.2"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "上越",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "高田 792"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "上越",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "糸魚川 999"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "上越",
+      "type": "AM",
+      "station": "BSN新潟放送",
+      "frequency": "ワイドFM高田・糸魚川 94.8"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "上越",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "糸魚川 85.1"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "上越",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "高田 86.0"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "上越",
+      "type": "FM",
+      "station": "FM NIIGATA",
+      "frequency": "糸魚川 79.2"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "上越",
+      "type": "FM",
+      "station": "FM NIIGATA",
+      "frequency": "高田 84.7"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "上越",
+      "type": "コミュニティFM",
+      "station": "FMじょうえつ",
+      "frequency": "上越 76.1"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "上越",
+      "type": "コミュニティFM",
+      "station": "FMみょうこう",
+      "frequency": "妙高 78.5"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(長岡・柏崎)",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "新潟 837"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(長岡・柏崎)",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "柏崎 981"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(長岡・柏崎)",
+      "type": "AM",
+      "station": "BSN新潟放送",
+      "frequency": "AM新潟 1116"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(長岡・柏崎)",
+      "type": "AM",
+      "station": "BSN新潟放送",
+      "frequency": "ワイドFM新潟 92.7"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(長岡・柏崎)",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "新潟 82.3"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(長岡・柏崎)",
+      "type": "FM",
+      "station": "FM NIIGATA",
+      "frequency": "新潟 77.5"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(長岡・柏崎)",
+      "type": "コミュニティFM",
+      "station": "FMピッカラ\n柏崎コミュニティ放送",
+      "frequency": "柏崎 76.3"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(長岡・柏崎)",
+      "type": "コミュニティFM",
+      "station": "FMながおか",
+      "frequency": "長岡 80.7"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(長岡・柏崎)",
+      "type": "コミュニティFM",
+      "station": "ラヂオは～と\n燕三条エフエム",
+      "frequency": "燕・三条 76.8"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(魚沼・十日町)",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "津南 1161"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(魚沼・十日町)",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "六日町 1323"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(魚沼・十日町)",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "十日町 1341"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(魚沼・十日町)",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "小出 1368"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(魚沼・十日町)",
+      "type": "AM",
+      "station": "BSN新潟放送",
+      "frequency": "ワイドFM大和 94.8"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(魚沼・十日町)",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "大和 83.5"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(魚沼・十日町)",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "松代 84.4"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(魚沼・十日町)",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "越後湯沢 85.3"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(魚沼・十日町)",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "津南 87.0"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(魚沼・十日町)",
+      "type": "FM",
+      "station": "FM NIIGATA",
+      "frequency": "津南 80.2"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(魚沼・十日町)",
+      "type": "FM",
+      "station": "FM NIIGATA",
+      "frequency": "越後湯沢 81.7"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(魚沼・十日町)",
+      "type": "FM",
+      "station": "FM NIIGATA",
+      "frequency": "大和 86.5"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(魚沼・十日町)",
+      "type": "コミュニティFM",
+      "station": "FMゆきぐに",
+      "frequency": "南魚沼・湯沢 76.2"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(魚沼・十日町)",
+      "type": "コミュニティFM",
+      "station": "FMとおかまち",
+      "frequency": "十日町 78.3"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "中越(魚沼・十日町)",
+      "type": "コミュニティFM",
+      "station": "FM魚沼",
+      "frequency": "魚沼 81.4"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "下越",
+      "type": "AM",
+      "station": "NHK AM",
+      "frequency": "新潟 837"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "下越",
+      "type": "AM",
+      "station": "BSN新潟放送",
+      "frequency": "AM新潟 1116"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "下越",
+      "type": "AM",
+      "station": "BSN新潟放送",
+      "frequency": "ワイドFM新潟 92.7"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "下越",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "新潟 82.3"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "下越",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "府屋 85.6"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "下越",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "高千 86.1"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "下越",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "両津 86.9"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "下越",
+      "type": "FM",
+      "station": "NHK FM",
+      "frequency": "相川 87.5"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "下越",
+      "type": "FM",
+      "station": "FM NIIGATA",
+      "frequency": "新潟 77.5"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "下越",
+      "type": "FM",
+      "station": "FM NIIGATA",
+      "frequency": "津川 80.2"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "下越",
+      "type": "コミュニティFM",
+      "station": "ラジオ・チャット\nエフエム新津",
+      "frequency": "新潟秋葉 76.1"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "下越",
+      "type": "コミュニティFM",
+      "station": "FM KENTO\nけんと放送",
+      "frequency": "新潟中央 76.5"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "下越",
+      "type": "コミュニティFM",
+      "station": "シバラジ\nエフエムしばた",
+      "frequency": "新発田 76.9"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "下越",
+      "type": "コミュニティFM",
+      "station": "ラヂオは～と\n燕三条エフエム",
+      "frequency": "燕・三条 76.8"
+    },
+    {
+      "prefecture": "新潟",
+      "area": "下越",
+      "type": "コミュニティFM",
+      "station": "ぽかぽかラジオ\nエフエム角田山",
+      "frequency": "新潟西蒲 84.9"
+    }
+  ],
+  "stationUrls": {
+    "NHK AM": "https://www.nhk.or.jp/radio/",
+    "NHK FM": "https://www.nhk.or.jp/radio/",
+    "YBC山形放送": "https://www.ybc.co.jp/",
+    "Rhythm Station\nエフエム山形": "https://www.rfm.co.jp/",
+    "ラジオモンスター\n山形コミュニティ放送": "https://www.fm762.jp/",
+    "あすラジ\n新庄コミュニティ放送": "https://www.fm-shinjo.co.jp/",
+    "おらんだラジオ\nエフエムい～じゃん": "https://oranda-radio.jp/",
+    "ハーバーRADIO\n酒田エフエム": "https://www.sakatafm.com/",
+    "よねざわNCVエフエム": "https://www.ncv.co.jp/",
+    "BSN新潟放送": "https://www.ohbsn.com/",
+    "FM NIIGATA": "https://www.fmniigata.com/",
+    "FM-NIIGATA": "https://www.fmniigata.com/",
+    "FM KENTO\nけんと放送": "https://fmkento.com/",
+    "FMじょうえつ": "https://www.fmjojyu.com/",
+    "FMながおか": "https://www.fmnagaoka.com/",
+    "FMとおかまち": "https://www.fm-tokamachi.com/",
+    "FMゆきぐに": "https://www.fm-yukiguni.com/",
+    "FMみょうこう": "https://fm-myoko.jp/",
+    "FM魚沼": "https://www.fm-u.jp/",
+    "FMピッカラ\n柏崎コミュニティ放送": "https://www.kisnet.or.jp/pikkara/",
+    "シバラジ\nエフエムしばた": "https://www.shibata-fm.com/",
+    "ラジオ・チャット\nエフエム新津": "https://www.chat761.com/",
+    "ラヂオは～と\n燕三条エフエム": "https://www.heart768.com/",
+    "ぽかぽかラジオ\nエフエム角田山": "https://www.fm-kakuda.com/",
+    "rfcラジオ福島": "https://www.rfc.jp/",
+    "ふくしまFM": "https://www.fmf.co.jp/",
+    "FMポコ\n福島コミュニティ放送": "https://fm-poco.co.jp/",
+    "SEA WAVE\nFMいわき": "https://www.fm-iwaki.co.jp/",
+    "KOCOラジ\n郡山コミュニティ放送": "https://www.kocofm.jp/",
+    "ULTRA FM": "https://www.fm764.jp/",
+    "FM Mot.Com": "https://www.fm-mot.com/",
+    "FM愛's\nエフエム会津": "https://www.fm-aizu.co.jp/",
+    "FMきたかた": "https://www.fm-kitakata.co.jp/",
+    "FM KENTO": "https://fmkento.com/"
+  }
+}

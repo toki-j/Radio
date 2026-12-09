@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#555b60">
+  <meta name="description" content="都道府県・エリアからAM/FMラジオの放送局と周波数を探せるラジオ周波数ガイド。">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <title>ラジオ周波数ガイド</title>
+  <style>
+    :root{--bg:#e7e9ea;--panel:#f7f8f8;--ink:#30363a;--muted:#687177;--line:#cbd0d3;--am:#247fc2;--fm:#98623d;--cfm:#43865b}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif}
+    header{background:linear-gradient(135deg,#454b50,#70777c);color:#fff;padding:27px 18px 24px;text-align:center;box-shadow:0 3px 12px #0002}
+    .brand{font-size:clamp(23px,5vw,32px);font-weight:800;letter-spacing:.06em}
+    header p{margin:7px 0 0;color:#e0e3e5;font-size:13px}
+    main{width:min(920px,calc(100% - 28px));margin:22px auto 36px}
+    .panel{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:18px;margin-bottom:17px;box-shadow:0 2px 8px #0000000a}
+    .section-title{font-size:16px;font-weight:750;margin:0 0 13px;display:flex;align-items:center;gap:8px}
+    .section-title:before{content:"";width:5px;height:18px;background:#777f84;border-radius:4px}
+    .selectors{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+    label{display:block;font-size:13px;color:var(--muted);font-weight:650;margin-bottom:6px}
+    select{width:100%;padding:12px 38px 12px 12px;border:1px solid #b9c0c4;border-radius:9px;background:#fff;color:var(--ink);font:inherit;font-size:15px}
+    select:disabled{background:#e9ebec;color:#969da1}
+    .hint{font-size:12px;color:var(--muted);margin:12px 0 0}
+    #results-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:13px}
+    #results-title{font-size:17px;font-weight:800;margin:0}
+    #count{font-size:12px;color:var(--muted);white-space:nowrap}
+    .legend{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+    .legend span{font-size:11px;color:#fff;padding:5px 9px;border-radius:20px}
+    .legend .am{background:var(--am)}.legend .fm{background:var(--fm)}.legend .cfm{background:var(--cfm)}
+    .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:11px}
+    .tile{display:block;text-decoration:none;color:#fff;border-radius:12px;padding:14px 15px;min-height:105px;box-shadow:0 2px 5px #0002;transition:transform .15s,filter .15s}
+    .tile:hover{transform:translateY(-2px);filter:brightness(1.06)}
+    .tile.am{background:var(--am)}.tile.fm{background:var(--fm)}.tile.cfm{background:var(--cfm)}
+    .tile-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+    .type{font-size:10px;font-weight:750;letter-spacing:.08em;border:1px solid #ffffff80;border-radius:20px;padding:3px 7px}
+    .external{font-size:12px;opacity:.85}
+    .station{font-weight:800;font-size:15px;line-height:1.45;white-space:pre-line}
+    .freqs{font-size:13px;line-height:1.65;margin-top:8px;opacity:.97;white-space:pre-line}
+    .empty{text-align:center;color:var(--muted);padding:35px 10px;font-size:14px}
+    .links{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
+    .link-card{display:flex;align-items:center;justify-content:center;min-height:95px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-decoration:none;transition:transform .15s,box-shadow .15s}
+    .link-card:hover{transform:translateY(-2px);box-shadow:0 4px 12px #0002}
+    .link-card img{display:block;max-width:100%;max-height:72px;object-fit:contain}
+    footer{text-align:center;color:#737b80;font-size:11px;padding:0 15px 25px}
+    @media(max-width:560px){main{width:calc(100% - 20px);margin-top:14px}.panel{padding:15px}.selectors{grid-template-columns:1fr}.links{grid-template-columns:1fr;gap:8px}.link-card{min-height:72px}.link-card img{max-height:55px}.tiles{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="brand">RADIO FREQUENCY GUIDE</div>
+  <p>全国のラジオ放送局・周波数をエリアから探す</p>
+</header>
+<main>
+  <section class="panel">
+    <h2 class="section-title">受信エリアを選択</h2>
+    <div class="selectors">
+      <div><label for="prefecture">都道府県</label><select id="prefecture"><option value="">都道府県を選択</option></select></div>
+      <div><label for="area">エリア</label><select id="area" disabled><option value="">先に都道府県を選択</option></select></div>
+    </div>
+    <p class="hint">都道府県を選択すると、その県内のエリアが表示されます。</p>
+  </section>
+  <section class="panel" aria-live="polite">
+    <div id="results-head"><h2 id="results-title">放送局一覧</h2><span id="count"></span></div>
+    <div class="legend"><span class="am">AM</span><span class="fm">FM</span><span class="cfm">コミュニティFM</span></div>
+    <div id="tiles" class="empty">都道府県とエリアを選択してください。</div>
+  </section>
+  <section class="panel">
+    <h2 class="section-title">インターネットラジオ</h2>
+    <div class="links">
+      <a class="link-card" href="https://radiko.jp/" target="_blank" rel="noopener noreferrer" aria-label="radikoを別タブで開く"><img src="assets/radiko.jpg" alt="radiko"></a>
+      <a class="link-card" href="https://www.nhk.or.jp/radio/" target="_blank" rel="noopener noreferrer" aria-label="NHKらじるらじるを別タブで開く"><img src="assets/rajiru.webp" alt="NHKらじる★らじる"></a>
+      <a class="link-card" href="https://www.jcbasimul.com/" target="_blank" rel="noopener noreferrer" aria-label="JCBAインターネットサイマルラジオを別タブで開く"><img src="assets/jcba.jpg" alt="JCBAインターネットサイマルラジオ"></a>
+    </div>
+  </section>
+</main>
+<footer>周波数データ：アップロードされたExcel資料をもとに作成</footer>
+<script>
+(async()=>{
+  const $=id=>document.getElementById(id);
+  const prefecture=$("prefecture"), area=$("area"), tiles=$("tiles");
+  const data=await fetch("data.json").then(r=>{if(!r.ok)throw new Error("data.json");return r.json()});
+  const records=data.records;
+  const prefectures=[...new Set(records.map(r=>r.prefecture).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"ja"));
+  prefectures.forEach(p=>prefecture.add(new Option(p+"県",p)));
+  const typeClass=t=>t==="AM"?"am":t==="FM"?"fm":"cfm";
+  const typeLabel=t=>t==="コミュニティFM"?"コミュニティFM":t;
+  function showEmpty(message){tiles.className="empty";tiles.textContent=message;$("count").textContent="";}
+  prefecture.addEventListener("change",()=>{
+    area.innerHTML='<option value="">エリアを選択</option>';
+    const p=prefecture.value;
+    const areas=[...new Set(records.filter(r=>r.prefecture===p).map(r=>r.area).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"ja"));
+    areas.forEach(a=>area.add(new Option(a,a)));
+    area.disabled=!p;
+    $("results-title").textContent=p?p+"県の放送局":"放送局一覧";
+    showEmpty(p?"エリアを選択してください。":"都道府県とエリアを選択してください。");
+  });
+  area.addEventListener("change",()=>{
+    const p=prefecture.value,a=area.value;
+    $("results-title").textContent=a?`${p}県・${a}エリア`:"放送局一覧";
+    if(!a){showEmpty("エリアを選択してください。");return;}
+    const subset=records.filter(r=>r.prefecture===p&&r.area===a);
+    const groups=new Map();
+    subset.forEach(r=>{
+      const key=[r.type,r.station].join("::");
+      if(!groups.has(key))groups.set(key,{type:r.type,station:r.station,frequencies:[]});
+      const g=groups.get(key);if(!g.frequencies.includes(r.frequency))g.frequencies.push(r.frequency);
+    });
+    const list=[...groups.values()].sort((x,y)=>{
+      const order={"AM":0,"FM":1,"コミュニティFM":2};
+      return (order[x.type]??9)-(order[y.type]??9)||x.station.localeCompare(y.station,"ja");
+    });
+    tiles.className="tiles";tiles.innerHTML="";
+    $("count").textContent=`${list.length}局`;
+    if(!list.length){showEmpty("このエリアのデータはありません。");return;}
+    list.forEach(g=>{
+      const link=document.createElement("a");
+      link.className=`tile ${typeClass(g.type)}`;
+      link.href=data.stationUrls[g.station]||("https://www.google.com/search?q="+encodeURIComponent(g.station+" 公式サイト"));
+      link.target="_blank";link.rel="noopener noreferrer";
+      const top=document.createElement("div");top.className="tile-top";
+      const badge=document.createElement("span");badge.className="type";badge.textContent=typeLabel(g.type);
+      const ext=document.createElement("span");ext.className="external";ext.textContent="公式サイト ↗";
+      top.append(badge,ext);
+      const name=document.createElement("div");name.className="station";name.textContent=g.station;
+      const freq=document.createElement("div");freq.className="freqs";freq.textContent=g.frequencies.join("　／　");
+      link.append(top,name,freq);tiles.append(link);
+    });
+  });
+})().catch(err=>{document.getElementById("tiles").textContent="データの読み込みに失敗しました。data.jsonが同じフォルダにあるか確認してください。";console.error(err)});
+</script>
+</body>
+</html>
