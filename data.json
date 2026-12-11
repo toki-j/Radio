@@ -1,0 +1,1415 @@
+[
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "AM",
+    "name": "NHK AM 仙台",
+    "freq": "仙台 891",
+    "priority": 2,
+    "url": "https://www.nhk.or.jp/sendai/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "AM",
+    "name": "NHK AM 仙台",
+    "freq": "鳴子 1161",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/sendai/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "AM",
+    "name": "tbc東北放送",
+    "freq": "AM仙台 1260",
+    "priority": 2,
+    "url": "https://www.tbc-sendai.co.jp/radio/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "AM",
+    "name": "tbc東北放送",
+    "freq": "ワイドFM仙台 93.5",
+    "priority": 2,
+    "url": "https://www.tbc-sendai.co.jp/radio/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "AM",
+    "name": "tbc東北放送",
+    "freq": "鳴子 1557",
+    "priority": 0,
+    "url": "https://www.tbc-sendai.co.jp/radio/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "FM",
+    "name": "NHK FM 仙台",
+    "freq": "仙台 82.5",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/sendai/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "FM",
+    "name": "NHK FM 仙台",
+    "freq": "白石 84.3",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/sendai/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "FM",
+    "name": "NHK FM 仙台",
+    "freq": "鳴子 85.2",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/sendai/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "FM",
+    "name": "Date fm\nエフエム仙台",
+    "freq": "仙台 77.1",
+    "priority": 2,
+    "url": "https://datefm.jp/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "FM",
+    "name": "Date fm\nエフエム仙台",
+    "freq": "白石 81.4",
+    "priority": 1,
+    "url": "https://datefm.jp/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "FM",
+    "name": "Date fm\nエフエム仙台",
+    "freq": "鳴子 84.1",
+    "priority": 1,
+    "url": "https://datefm.jp/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "コミュニティFM",
+    "name": "ラジオ3\n（仙台シティエフエム）",
+    "freq": "仙台若林 76.2",
+    "priority": 1,
+    "url": "https://www.radio3.jp/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "コミュニティFM",
+    "name": "BAY WAVE\n（エフエムベイエリア）",
+    "freq": "塩竈 78.1",
+    "priority": 1,
+    "url": "https://www.bay-wave.co.jp/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "コミュニティFM",
+    "name": "ラジオ石巻",
+    "freq": "石巻 76.4",
+    "priority": 1,
+    "url": "http://www.fm764.jp/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "コミュニティFM",
+    "name": "ほほえみ\n（エフエムいわぬま）",
+    "freq": "岩沼 77.9",
+    "priority": 1,
+    "url": "https://www.fm779.net/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "コミュニティFM",
+    "name": "FMいずみ\n（せんだい泉エフエム）",
+    "freq": "仙台泉 79.7",
+    "priority": 1,
+    "url": "https://www.fm797.co.jp/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "コミュニティFM",
+    "name": "エフエムたいはく",
+    "freq": "仙台太白 78.9",
+    "priority": 1,
+    "url": "https://www.fm-t.net/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "コミュニティFM",
+    "name": "H@!FM　はっとエフエム\n（登米コミュニティエフエム）",
+    "freq": "登米 76.7",
+    "priority": 1,
+    "url": "https://hat-fm.net/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "コミュニティFM",
+    "name": "OCR FM835\n（おおさきエフエム放送）",
+    "freq": "大崎 83.5",
+    "priority": 1,
+    "url": "https://oosaki-fm.or.jp/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "コミュニティFM",
+    "name": "Rakuten.FM TOHOKU",
+    "freq": "仙台宮城野 89.1",
+    "priority": 1,
+    "url": "https://www.rakuteneagles.jp/radio/"
+  },
+  {
+    "pref": "宮城",
+    "area": "仙台",
+    "type": "コミュニティFM",
+    "name": "なとらじ801\n（エフエムなとり）",
+    "freq": "名取 80.1",
+    "priority": 1,
+    "url": "https://www.natori801.jp/"
+  },
+  {
+    "pref": "宮城",
+    "area": "気仙沼・本吉",
+    "type": "AM",
+    "name": "NHK AM 仙台",
+    "freq": "気仙沼 1161",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/sendai/"
+  },
+  {
+    "pref": "宮城",
+    "area": "気仙沼・本吉",
+    "type": "AM",
+    "name": "NHK AM 仙台",
+    "freq": "志津川 981",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/sendai/"
+  },
+  {
+    "pref": "宮城",
+    "area": "気仙沼・本吉",
+    "type": "AM",
+    "name": "tbc東北放送",
+    "freq": "気仙沼 801",
+    "priority": 1,
+    "url": "https://www.tbc-sendai.co.jp/radio/"
+  },
+  {
+    "pref": "宮城",
+    "area": "気仙沼・本吉",
+    "type": "AM",
+    "name": "tbc東北放送",
+    "freq": "志津川 1215",
+    "priority": 0,
+    "url": "https://www.tbc-sendai.co.jp/radio/"
+  },
+  {
+    "pref": "宮城",
+    "area": "気仙沼・本吉",
+    "type": "AM",
+    "name": "tbc東北放送",
+    "freq": "ワイドFM仙台 93.5",
+    "priority": 0,
+    "url": "https://www.tbc-sendai.co.jp/radio/"
+  },
+  {
+    "pref": "宮城",
+    "area": "気仙沼・本吉",
+    "type": "FM",
+    "name": "NHK FM 仙台",
+    "freq": "気仙沼 84.6",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/sendai/"
+  },
+  {
+    "pref": "宮城",
+    "area": "気仙沼・本吉",
+    "type": "FM",
+    "name": "NHK FM 仙台",
+    "freq": "志津川 85.2",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/sendai/"
+  },
+  {
+    "pref": "宮城",
+    "area": "気仙沼・本吉",
+    "type": "FM",
+    "name": "Date fm\nエフエム仙台",
+    "freq": "気仙沼 81.3",
+    "priority": 1,
+    "url": "https://datefm.jp/"
+  },
+  {
+    "pref": "宮城",
+    "area": "気仙沼・本吉",
+    "type": "FM",
+    "name": "Date fm\nエフエム仙台",
+    "freq": "志津川 84.1",
+    "priority": 0,
+    "url": "https://datefm.jp/"
+  },
+  {
+    "pref": "宮城",
+    "area": "気仙沼・本吉",
+    "type": "コミュニティFM",
+    "name": "ぎょっとFM\n（ラヂオ気仙沼）",
+    "freq": "気仙沼 77.5",
+    "priority": 1,
+    "url": "https://kfm775.co.jp/"
+  },
+  {
+    "pref": "宮城",
+    "area": "気仙沼・本吉",
+    "type": "コミュニティFM",
+    "name": "H@!FM　はっとエフエム\n（登米コミュニティエフエム）",
+    "freq": "登米 76.7",
+    "priority": 1,
+    "url": "https://hat-fm.net/"
+  },
+  {
+    "pref": "山形",
+    "area": "村山",
+    "type": "AM",
+    "name": "NHK AM 山形",
+    "freq": "山形 540",
+    "priority": 2,
+    "url": "https://www.nhk.or.jp/yamagata/"
+  },
+  {
+    "pref": "山形",
+    "area": "村山",
+    "type": "AM",
+    "name": "YBC山形放送",
+    "freq": "AM山形 918",
+    "priority": 2,
+    "url": "https://www.ybc.co.jp/radio/"
+  },
+  {
+    "pref": "山形",
+    "area": "村山",
+    "type": "AM",
+    "name": "YBC山形放送",
+    "freq": "ワイドFM山形 92.4",
+    "priority": 2,
+    "url": "https://www.ybc.co.jp/radio/"
+  },
+  {
+    "pref": "山形",
+    "area": "村山",
+    "type": "FM",
+    "name": "NHK FM 山形",
+    "freq": "山形 82.1",
+    "priority": 2,
+    "url": "https://www.nhk.or.jp/yamagata/"
+  },
+  {
+    "pref": "山形",
+    "area": "村山",
+    "type": "FM",
+    "name": "NHK FM 山形",
+    "freq": "朝日 83.7",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/yamagata/"
+  },
+  {
+    "pref": "山形",
+    "area": "村山",
+    "type": "FM",
+    "name": "Rhythm Station\nエフエム山形",
+    "freq": "山形 80.4",
+    "priority": 2,
+    "url": "https://rfm.co.jp/"
+  },
+  {
+    "pref": "山形",
+    "area": "村山",
+    "type": "コミュニティFM",
+    "name": "ラジオモンスター\n（山形コミュニティ放送）",
+    "freq": "山形 76.2",
+    "priority": 1,
+    "url": "http://www.fm762.co.jp/"
+  },
+  {
+    "pref": "山形",
+    "area": "最上",
+    "type": "AM",
+    "name": "NHK AM 山形",
+    "freq": "新庄 1341",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/yamagata/"
+  },
+  {
+    "pref": "山形",
+    "area": "最上",
+    "type": "AM",
+    "name": "YBC山形放送",
+    "freq": "新庄AM 918",
+    "priority": 1,
+    "url": "https://www.ybc.co.jp/radio/"
+  },
+  {
+    "pref": "山形",
+    "area": "最上",
+    "type": "FM",
+    "name": "NHK FM 山形",
+    "freq": "新庄 88.3",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/yamagata/"
+  },
+  {
+    "pref": "山形",
+    "area": "最上",
+    "type": "FM",
+    "name": "Rhythm Station\nエフエム山形",
+    "freq": "新庄 78.2",
+    "priority": 1,
+    "url": "https://rfm.co.jp/"
+  },
+  {
+    "pref": "山形",
+    "area": "最上",
+    "type": "コミュニティFM",
+    "name": "あすラジ\n（新庄コミュニティ放送）",
+    "freq": "新庄 89.6",
+    "priority": 1,
+    "url": "https://www.fm-shinjo-asuradi.com/"
+  },
+  {
+    "pref": "山形",
+    "area": "置賜",
+    "type": "AM",
+    "name": "NHK AM 山形",
+    "freq": "米沢 1026",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/yamagata/"
+  },
+  {
+    "pref": "山形",
+    "area": "置賜",
+    "type": "AM",
+    "name": "NHK AM 山形",
+    "freq": "小国 1584",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/yamagata/"
+  },
+  {
+    "pref": "山形",
+    "area": "置賜",
+    "type": "AM",
+    "name": "YBC山形放送",
+    "freq": "AM米沢・小国 918",
+    "priority": 1,
+    "url": "https://www.ybc.co.jp/radio/"
+  },
+  {
+    "pref": "山形",
+    "area": "置賜",
+    "type": "AM",
+    "name": "YBC山形放送",
+    "freq": "ワイドFM置賜 92.4",
+    "priority": 1,
+    "url": "https://www.ybc.co.jp/radio/"
+  },
+  {
+    "pref": "山形",
+    "area": "置賜",
+    "type": "FM",
+    "name": "NHK FM 山形",
+    "freq": "米沢 84.2",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/yamagata/"
+  },
+  {
+    "pref": "山形",
+    "area": "置賜",
+    "type": "FM",
+    "name": "NHK FM 山形",
+    "freq": "白鷹 84.0",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/yamagata/"
+  },
+  {
+    "pref": "山形",
+    "area": "置賜",
+    "type": "FM",
+    "name": "NHK FM 山形",
+    "freq": "長井 84.6",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/yamagata/"
+  },
+  {
+    "pref": "山形",
+    "area": "置賜",
+    "type": "FM",
+    "name": "NHK FM 山形",
+    "freq": "小国 89.8",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/yamagata/"
+  },
+  {
+    "pref": "山形",
+    "area": "置賜",
+    "type": "FM",
+    "name": "Rhythm Station\nエフエム山形",
+    "freq": "米沢 77.3",
+    "priority": 1,
+    "url": "https://rfm.co.jp/"
+  },
+  {
+    "pref": "山形",
+    "area": "置賜",
+    "type": "コミュニティFM",
+    "name": "おきたまGO!\n（おきたまNCVエフエム）",
+    "freq": "米沢 83.4",
+    "priority": 1,
+    "url": "https://fm834.jp/"
+  },
+  {
+    "pref": "山形",
+    "area": "置賜",
+    "type": "コミュニティFM",
+    "name": "おらんだラジオ\n（エフエムい～じゃん）",
+    "freq": "長井 77.7",
+    "priority": 1,
+    "url": "https://oranda-radio.jp/"
+  },
+  {
+    "pref": "山形",
+    "area": "庄内",
+    "type": "AM",
+    "name": "NHK AM 山形",
+    "freq": "鶴岡 1368",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/yamagata/"
+  },
+  {
+    "pref": "山形",
+    "area": "庄内",
+    "type": "AM",
+    "name": "NHK AM 山形",
+    "freq": "温海 1584",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/yamagata/"
+  },
+  {
+    "pref": "山形",
+    "area": "庄内",
+    "type": "AM",
+    "name": "YBC山形放送",
+    "freq": "AM鶴岡・酒田 918",
+    "priority": 1,
+    "url": "https://www.ybc.co.jp/radio/"
+  },
+  {
+    "pref": "山形",
+    "area": "庄内",
+    "type": "AM",
+    "name": "YBC山形放送",
+    "freq": "ワイドFM庄内 92.4",
+    "priority": 1,
+    "url": "https://www.ybc.co.jp/radio/"
+  },
+  {
+    "pref": "山形",
+    "area": "庄内",
+    "type": "FM",
+    "name": "NHK FM 山形",
+    "freq": "鶴岡 86.0",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/yamagata/"
+  },
+  {
+    "pref": "山形",
+    "area": "庄内",
+    "type": "FM",
+    "name": "NHK FM 山形",
+    "freq": "温海 84.8",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/yamagata/"
+  },
+  {
+    "pref": "山形",
+    "area": "庄内",
+    "type": "FM",
+    "name": "Rhythm Station\nエフエム山形",
+    "freq": "鶴岡 76.9",
+    "priority": 1,
+    "url": "https://rfm.co.jp/"
+  },
+  {
+    "pref": "山形",
+    "area": "庄内",
+    "type": "コミュニティFM",
+    "name": "ハーバーRADIO\n（酒田エフエム）",
+    "freq": "酒田 76.1",
+    "priority": 1,
+    "url": "https://www.sakatafm.com/"
+  },
+  {
+    "pref": "福島",
+    "area": "浜通り",
+    "type": "AM",
+    "name": "NHK AM 福島",
+    "freq": "いわき 1341",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "浜通り",
+    "type": "AM",
+    "name": "NHK AM 福島",
+    "freq": "原町 1026",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "浜通り",
+    "type": "AM",
+    "name": "NHK AM 福島",
+    "freq": "双葉 1161",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "浜通り",
+    "type": "AM",
+    "name": "rfcラジオ福島",
+    "freq": "AMいわき 1341",
+    "priority": 1,
+    "url": "https://www.rfc.jp/index.php"
+  },
+  {
+    "pref": "福島",
+    "area": "浜通り",
+    "type": "AM",
+    "name": "rfcラジオ福島",
+    "freq": "ワイドFMいわき・原町 90.2",
+    "priority": 1,
+    "url": "https://www.rfc.jp/index.php"
+  },
+  {
+    "pref": "福島",
+    "area": "浜通り",
+    "type": "FM",
+    "name": "NHK FM 福島",
+    "freq": "いわき 86.1",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "浜通り",
+    "type": "FM",
+    "name": "NHK FM 福島",
+    "freq": "原町 83.3",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "浜通り",
+    "type": "FM",
+    "name": "NHK FM 福島",
+    "freq": "勿来 83.6",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "浜通り",
+    "type": "FM",
+    "name": "NHK FM 福島",
+    "freq": "塙 83.8",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "浜通り",
+    "type": "FM",
+    "name": "NHK FM 福島",
+    "freq": "富岡 83.8",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "浜通り",
+    "type": "FM",
+    "name": "ふくしまFM",
+    "freq": "いわき・原町 78.6",
+    "priority": 1,
+    "url": "https://www.fmf.co.jp/"
+  },
+  {
+    "pref": "福島",
+    "area": "浜通り",
+    "type": "コミュニティFM",
+    "name": "SEA WAVE\n（FMいわき）",
+    "freq": "いわき 76.2",
+    "priority": 1,
+    "url": "https://www.fm-iwaki.co.jp/"
+  },
+  {
+    "pref": "福島",
+    "area": "中通り",
+    "type": "AM",
+    "name": "NHK AM 福島",
+    "freq": "福島 1323",
+    "priority": 2,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "中通り",
+    "type": "AM",
+    "name": "NHK AM 福島",
+    "freq": "郡山 846",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "中通り",
+    "type": "AM",
+    "name": "rfcラジオ福島",
+    "freq": "AM福島 1458",
+    "priority": 2,
+    "url": "https://www.rfc.jp/index.php"
+  },
+  {
+    "pref": "福島",
+    "area": "中通り",
+    "type": "AM",
+    "name": "rfcラジオ福島",
+    "freq": "AM郡山 1098",
+    "priority": 1,
+    "url": "https://www.rfc.jp/index.php"
+  },
+  {
+    "pref": "福島",
+    "area": "中通り",
+    "type": "AM",
+    "name": "rfcラジオ福島",
+    "freq": "ワイドFM福島・郡山 90.8",
+    "priority": 2,
+    "url": "https://www.rfc.jp/index.php"
+  },
+  {
+    "pref": "福島",
+    "area": "中通り",
+    "type": "FM",
+    "name": "NHK FM 福島",
+    "freq": "福島 85.3",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "中通り",
+    "type": "FM",
+    "name": "NHK FM 福島",
+    "freq": "小野 84.0",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "中通り",
+    "type": "FM",
+    "name": "NHK FM 福島",
+    "freq": "白河 84.3",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "中通り",
+    "type": "FM",
+    "name": "NHK FM 福島",
+    "freq": "月館 84.6",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "中通り",
+    "type": "FM",
+    "name": "ふくしまFM",
+    "freq": "郡山 81.8",
+    "priority": 2,
+    "url": "https://www.fmf.co.jp/"
+  },
+  {
+    "pref": "福島",
+    "area": "中通り",
+    "type": "FM",
+    "name": "ふくしまFM",
+    "freq": "白河 79.8",
+    "priority": 0,
+    "url": "https://www.fmf.co.jp/"
+  },
+  {
+    "pref": "福島",
+    "area": "中通り",
+    "type": "コミュニティFM",
+    "name": "FM POCO\n（福島コミュニティ放送）",
+    "freq": "福島 76.2",
+    "priority": 1,
+    "url": "https://fm-poco.co.jp/"
+  },
+  {
+    "pref": "福島",
+    "area": "中通り",
+    "type": "コミュニティFM",
+    "name": "FM Mot.Com",
+    "freq": "本宮 77.7",
+    "priority": 1,
+    "url": "http://www.fm-mot.com/"
+  },
+  {
+    "pref": "福島",
+    "area": "中通り",
+    "type": "コミュニティFM",
+    "name": "KOCOラジ\n（郡山コミュニティ放送）",
+    "freq": "郡山 79.1",
+    "priority": 1,
+    "url": "https://www.fm791.co.jp/"
+  },
+  {
+    "pref": "福島",
+    "area": "中通り",
+    "type": "コミュニティFM",
+    "name": "ULTRA FM",
+    "freq": "須賀川 86.8",
+    "priority": 1,
+    "url": "http://ultrafm868.jp/"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "AM",
+    "name": "NHK AM 福島",
+    "freq": "会津若松 1161",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "AM",
+    "name": "NHK AM 福島",
+    "freq": "田島 1341",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "AM",
+    "name": "NHK AM 福島",
+    "freq": "西会津 1368",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "AM",
+    "name": "NHK AM 福島",
+    "freq": "只見 1584",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "AM",
+    "name": "rfcラジオ福島",
+    "freq": "AM会津若松 1395",
+    "priority": 1,
+    "url": "https://www.rfc.jp/index.php"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "AM",
+    "name": "rfcラジオ福島",
+    "freq": "ワイドFM会津若松 90.8",
+    "priority": 1,
+    "url": "https://www.rfc.jp/index.php"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "AM",
+    "name": "rfcラジオ福島",
+    "freq": "FM東金山 77.8",
+    "priority": 0,
+    "url": "https://www.rfc.jp/index.php"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "AM",
+    "name": "rfcラジオ福島",
+    "freq": "FM西金山・金山 79.3",
+    "priority": 0,
+    "url": "https://www.rfc.jp/index.php"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "FM",
+    "name": "NHK FM 福島",
+    "freq": "西金山 83.3",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "FM",
+    "name": "NHK FM 福島",
+    "freq": "東只見 83.7",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "FM",
+    "name": "NHK FM 福島",
+    "freq": "東金山 84.1",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "FM",
+    "name": "NHK FM 福島",
+    "freq": "南郷 84.5",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "FM",
+    "name": "NHK FM 福島",
+    "freq": "只見 84.8",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "FM",
+    "name": "NHK FM 福島",
+    "freq": "柳津三島 84.9",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "FM",
+    "name": "NHK FM 福島",
+    "freq": "田島 85.0",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "FM",
+    "name": "NHK FM 福島",
+    "freq": "会津若松 85.9",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/fukushima/"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "FM",
+    "name": "ふくしまFM",
+    "freq": "会津若松 82.8",
+    "priority": 1,
+    "url": "https://www.fmf.co.jp/"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "コミュニティFM",
+    "name": "FM愛's\n（エフエム会津）",
+    "freq": "会津若松 76.2",
+    "priority": 1,
+    "url": "https://www.fmaizu.com/"
+  },
+  {
+    "pref": "福島",
+    "area": "会津",
+    "type": "コミュニティFM",
+    "name": "FMきたかた",
+    "freq": "喜多方 78.2",
+    "priority": 1,
+    "url": "https://www.fm-kitakata.co.jp/"
+  },
+  {
+    "pref": "新潟",
+    "area": "上越",
+    "type": "AM",
+    "name": "NHK AM 新潟",
+    "freq": "高田 792",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "上越",
+    "type": "AM",
+    "name": "NHK AM 新潟",
+    "freq": "糸魚川 999",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "上越",
+    "type": "AM",
+    "name": "BSN新潟放送",
+    "freq": "ワイドFM高田・糸魚川 94.8",
+    "priority": 1,
+    "url": "https://www.ohbsn.com/radio/"
+  },
+  {
+    "pref": "新潟",
+    "area": "上越",
+    "type": "FM",
+    "name": "NHK FM 新潟",
+    "freq": "高田 86.0",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "上越",
+    "type": "FM",
+    "name": "NHK FM 新潟",
+    "freq": "糸魚川 85.1",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "上越",
+    "type": "FM",
+    "name": "FM NIIGATA",
+    "freq": "高田 84.7",
+    "priority": 1,
+    "url": "https://www.fmniigata.com/"
+  },
+  {
+    "pref": "新潟",
+    "area": "上越",
+    "type": "FM",
+    "name": "FM NIIGATA",
+    "freq": "糸魚川 79.2",
+    "priority": 0,
+    "url": "https://www.fmniigata.com/"
+  },
+  {
+    "pref": "新潟",
+    "area": "上越",
+    "type": "コミュニティFM",
+    "name": "FMじょうえつ",
+    "freq": "上越 76.1",
+    "priority": 1,
+    "url": "https://www.fmj761.com/"
+  },
+  {
+    "pref": "新潟",
+    "area": "上越",
+    "type": "コミュニティFM",
+    "name": "FMみょうこう",
+    "freq": "妙高 78.5",
+    "priority": 1,
+    "url": "https://fm-myoko785.jp/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（長岡・柏崎）",
+    "type": "AM",
+    "name": "NHK AM 新潟",
+    "freq": "新潟 837",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（長岡・柏崎）",
+    "type": "AM",
+    "name": "NHK AM 新潟",
+    "freq": "柏崎 981",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（長岡・柏崎）",
+    "type": "AM",
+    "name": "BSN新潟放送",
+    "freq": "AM新潟 1116",
+    "priority": 1,
+    "url": "https://www.ohbsn.com/radio/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（長岡・柏崎）",
+    "type": "AM",
+    "name": "BSN新潟放送",
+    "freq": "ワイドFM新潟 92.7",
+    "priority": 1,
+    "url": "https://www.ohbsn.com/radio/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（長岡・柏崎）",
+    "type": "FM",
+    "name": "NHK FM 新潟",
+    "freq": "新潟 82.3",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（長岡・柏崎）",
+    "type": "FM",
+    "name": "FM NIIGATA",
+    "freq": "新潟 77.5",
+    "priority": 1,
+    "url": "https://www.fmniigata.com/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（長岡・柏崎）",
+    "type": "コミュニティFM",
+    "name": "FMピッカラ\n（柏崎コミュニティ放送）",
+    "freq": "柏崎 76.3",
+    "priority": 1,
+    "url": "https://fm-pikkara.com/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（長岡・柏崎）",
+    "type": "コミュニティFM",
+    "name": "FMながおか",
+    "freq": "長岡 80.7",
+    "priority": 1,
+    "url": "https://www.fmnagaoka.com/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（長岡・柏崎）",
+    "type": "コミュニティFM",
+    "name": "ラヂオは～と\n（燕三条エフエム）",
+    "freq": "燕・三条 76.8",
+    "priority": 1,
+    "url": "https://www.heart768.com/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（魚沼・十日町）",
+    "type": "AM",
+    "name": "NHK AM 新潟",
+    "freq": "小出 1368",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（魚沼・十日町）",
+    "type": "AM",
+    "name": "NHK AM 新潟",
+    "freq": "津南 1161",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（魚沼・十日町）",
+    "type": "AM",
+    "name": "NHK AM 新潟",
+    "freq": "六日町 1323",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（魚沼・十日町）",
+    "type": "AM",
+    "name": "NHK AM 新潟",
+    "freq": "十日町 1341",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（魚沼・十日町）",
+    "type": "AM",
+    "name": "BSN新潟放送",
+    "freq": "ワイドFM大和 94.8",
+    "priority": 1,
+    "url": "https://www.ohbsn.com/radio/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（魚沼・十日町）",
+    "type": "FM",
+    "name": "NHK FM 新潟",
+    "freq": "大和 83.5",
+    "priority": 1,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（魚沼・十日町）",
+    "type": "FM",
+    "name": "NHK FM 新潟",
+    "freq": "松代 84.4",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（魚沼・十日町）",
+    "type": "FM",
+    "name": "NHK FM 新潟",
+    "freq": "越後湯沢 85.3",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（魚沼・十日町）",
+    "type": "FM",
+    "name": "NHK FM 新潟",
+    "freq": "津南 87.0",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（魚沼・十日町）",
+    "type": "FM",
+    "name": "FM NIIGATA",
+    "freq": "大和 86.5",
+    "priority": 1,
+    "url": "https://www.fmniigata.com/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（魚沼・十日町）",
+    "type": "FM",
+    "name": "FM NIIGATA",
+    "freq": "津南 80.2",
+    "priority": 0,
+    "url": "https://www.fmniigata.com/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（魚沼・十日町）",
+    "type": "FM",
+    "name": "FM NIIGATA",
+    "freq": "越後湯沢 81.7",
+    "priority": 0,
+    "url": "https://www.fmniigata.com/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（魚沼・十日町）",
+    "type": "コミュニティFM",
+    "name": "FMゆきぐに",
+    "freq": "南魚沼・湯沢 76.2",
+    "priority": 1,
+    "url": "https://www.fm762.jp/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（魚沼・十日町）",
+    "type": "コミュニティFM",
+    "name": "FMとおかまち",
+    "freq": "十日町 78.3",
+    "priority": 1,
+    "url": "http://www.fm-tokamachi.com/"
+  },
+  {
+    "pref": "新潟",
+    "area": "中越（魚沼・十日町）",
+    "type": "コミュニティFM",
+    "name": "FMうおぬま",
+    "freq": "魚沼 81.4",
+    "priority": 1,
+    "url": "https://fm-u814.com/"
+  },
+  {
+    "pref": "新潟",
+    "area": "下越",
+    "type": "AM",
+    "name": "NHK AM 新潟",
+    "freq": "新潟 837",
+    "priority": 2,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "下越",
+    "type": "AM",
+    "name": "BSN新潟放送",
+    "freq": "AM新潟 1116",
+    "priority": 2,
+    "url": "https://www.ohbsn.com/radio/"
+  },
+  {
+    "pref": "新潟",
+    "area": "下越",
+    "type": "AM",
+    "name": "BSN新潟放送",
+    "freq": "ワイドFM新潟 92.7",
+    "priority": 2,
+    "url": "https://www.ohbsn.com/radio/"
+  },
+  {
+    "pref": "新潟",
+    "area": "下越",
+    "type": "FM",
+    "name": "NHK FM 新潟",
+    "freq": "新潟 82.3",
+    "priority": 2,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "下越",
+    "type": "FM",
+    "name": "NHK FM 新潟",
+    "freq": "府屋 85.6",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "下越",
+    "type": "FM",
+    "name": "NHK FM 新潟",
+    "freq": "高千 86.1",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "下越",
+    "type": "FM",
+    "name": "NHK FM 新潟",
+    "freq": "両津 86.9",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "下越",
+    "type": "FM",
+    "name": "NHK FM 新潟",
+    "freq": "相川 87.5",
+    "priority": 0,
+    "url": "https://www.nhk.or.jp/niigata/"
+  },
+  {
+    "pref": "新潟",
+    "area": "下越",
+    "type": "FM",
+    "name": "FM NIIGATA",
+    "freq": "新潟 77.5",
+    "priority": 2,
+    "url": "https://www.fmniigata.com/"
+  },
+  {
+    "pref": "新潟",
+    "area": "下越",
+    "type": "FM",
+    "name": "FM NIIGATA",
+    "freq": "津川 80.2",
+    "priority": 0,
+    "url": "https://www.fmniigata.com/"
+  },
+  {
+    "pref": "新潟",
+    "area": "下越",
+    "type": "コミュニティFM",
+    "name": "ラジオ・チャット\n（エフエム新津）",
+    "freq": "新潟秋葉 76.1",
+    "priority": 1,
+    "url": "https://www.chat761.com/index.html"
+  },
+  {
+    "pref": "新潟",
+    "area": "下越",
+    "type": "コミュニティFM",
+    "name": "FM KENTO\n（けんと放送）",
+    "freq": "新潟中央 76.5",
+    "priority": 1,
+    "url": "https://fmkento.com/"
+  },
+  {
+    "pref": "新潟",
+    "area": "下越",
+    "type": "コミュニティFM",
+    "name": "シバラジ\n（エフエムしばた）",
+    "freq": "新発田 76.9",
+    "priority": 1,
+    "url": "https://shibaradi769.com/"
+  },
+  {
+    "pref": "新潟",
+    "area": "下越",
+    "type": "コミュニティFM",
+    "name": "ラヂオは～と\n（燕三条エフエム）",
+    "freq": "燕・三条 76.8",
+    "priority": 1,
+    "url": "https://www.heart768.com/"
+  },
+  {
+    "pref": "新潟",
+    "area": "下越",
+    "type": "コミュニティFM",
+    "name": "ぽかぽかラジオ\n（エフエム角田山）",
+    "freq": "新潟西蒲 84.9",
+    "priority": 1,
+    "url": "http://www.pocaradi.com/"
+  }
+]
